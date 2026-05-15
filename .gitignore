@@ -1,0 +1,17 @@
+# Backups & build artefacts (not part of the published skill)
+*.bak
+*.skill.bak
+/build/
+/_review_*/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
